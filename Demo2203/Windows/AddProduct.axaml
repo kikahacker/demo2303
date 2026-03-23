@@ -11,7 +11,8 @@
         MaxHeight="970"
         x:DataType="local:AddProduct"
         MaxWidth="470"
-        FontFamily="Comic Sans MS">
+        FontFamily="Comic Sans MS"
+        Icon="../Assets/icon.ico">
   <Border BorderThickness="15"
           BorderBrush="#92d050">
     <StackPanel Margin="20">

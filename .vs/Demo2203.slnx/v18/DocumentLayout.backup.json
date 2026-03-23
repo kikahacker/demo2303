@@ -3,6 +3,14 @@
   "WorkspaceRootPath": "C:\\Users\\class_student\\source\\repos\\last\\Demo2203\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{D183131C-82F2-C036-CEFB-579DD17FD622}|Demo2203\\Demo2203.csproj|c:\\users\\class_student\\source\\repos\\last\\demo2203\\demo2203\\windows\\addproduct.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D183131C-82F2-C036-CEFB-579DD17FD622}|Demo2203\\Demo2203.csproj|solutionrelative:demo2203\\windows\\addproduct.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D183131C-82F2-C036-CEFB-579DD17FD622}|Demo2203\\Demo2203.csproj|c:\\users\\class_student\\source\\repos\\last\\demo2203\\demo2203\\windows\\addproduct.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{D183131C-82F2-C036-CEFB-579DD17FD622}|Demo2203\\Demo2203.csproj|solutionrelative:demo2203\\windows\\addproduct.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{D183131C-82F2-C036-CEFB-579DD17FD622}|Demo2203\\Demo2203.csproj|c:\\users\\class_student\\source\\repos\\last\\demo2203\\demo2203\\windows\\usercontrols\\productusercontrol.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D183131C-82F2-C036-CEFB-579DD17FD622}|Demo2203\\Demo2203.csproj|solutionrelative:demo2203\\windows\\usercontrols\\productusercontrol.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -13,14 +21,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{D183131C-82F2-C036-CEFB-579DD17FD622}|Demo2203\\Demo2203.csproj|c:\\users\\class_student\\source\\repos\\last\\demo2203\\demo2203\\windows\\adminwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
       "RelativeMoniker": "D:0:0:{D183131C-82F2-C036-CEFB-579DD17FD622}|Demo2203\\Demo2203.csproj|solutionrelative:demo2203\\windows\\adminwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D183131C-82F2-C036-CEFB-579DD17FD622}|Demo2203\\Demo2203.csproj|c:\\users\\class_student\\source\\repos\\last\\demo2203\\demo2203\\windows\\addproduct.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D183131C-82F2-C036-CEFB-579DD17FD622}|Demo2203\\Demo2203.csproj|solutionrelative:demo2203\\windows\\addproduct.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D183131C-82F2-C036-CEFB-579DD17FD622}|Demo2203\\Demo2203.csproj|c:\\users\\class_student\\source\\repos\\last\\demo2203\\demo2203\\windows\\addproduct.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
-      "RelativeMoniker": "D:0:0:{D183131C-82F2-C036-CEFB-579DD17FD622}|Demo2203\\Demo2203.csproj|solutionrelative:demo2203\\windows\\addproduct.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{D183131C-82F2-C036-CEFB-579DD17FD622}|Demo2203\\Demo2203.csproj|c:\\users\\class_student\\source\\repos\\last\\demo2203\\demo2203\\windows\\adminwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -54,23 +54,23 @@
       "DocumentGroups": [
         {
           "DockedHeight": 194,
-          "SelectedChildIndex": 6,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 1,
               "Title": "AddProduct.axaml",
               "DocumentMoniker": "C:\\Users\\class_student\\source\\repos\\last\\Demo2203\\Demo2203\\Windows\\AddProduct.axaml",
               "RelativeDocumentMoniker": "Demo2203\\Windows\\AddProduct.axaml",
-              "ToolTip": "C:\\Users\\class_student\\source\\repos\\last\\Demo2203\\Demo2203\\Windows\\AddProduct.axaml",
-              "RelativeToolTip": "Demo2203\\Windows\\AddProduct.axaml",
+              "ToolTip": "C:\\Users\\class_student\\source\\repos\\last\\Demo2203\\Demo2203\\Windows\\AddProduct.axaml*",
+              "RelativeToolTip": "Demo2203\\Windows\\AddProduct.axaml*",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
               "WhenOpened": "2026-03-23T08:51:00.403Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 0,
               "Title": "AddProduct.axaml.cs",
               "DocumentMoniker": "C:\\Users\\class_student\\source\\repos\\last\\Demo2203\\Demo2203\\Windows\\AddProduct.axaml.cs",
               "RelativeDocumentMoniker": "Demo2203\\Windows\\AddProduct.axaml.cs",
@@ -83,15 +83,14 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 4,
               "Title": "AdminWindow.axaml",
               "DocumentMoniker": "C:\\Users\\class_student\\source\\repos\\last\\Demo2203\\Demo2203\\Windows\\AdminWindow.axaml",
               "RelativeDocumentMoniker": "Demo2203\\Windows\\AdminWindow.axaml",
               "ToolTip": "C:\\Users\\class_student\\source\\repos\\last\\Demo2203\\Demo2203\\Windows\\AdminWindow.axaml",
               "RelativeToolTip": "Demo2203\\Windows\\AdminWindow.axaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-03-23T08:38:27.402Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-23T08:38:27.402Z"
             },
             {
               "$type": "Document",
@@ -103,8 +102,7 @@
               "RelativeToolTip": "Demo2203\\Windows\\AdminWindow.axaml.cs",
               "ViewState": "AgIAAJQAAAAAAAAAAAAgwK4AAAAxAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-23T08:38:27.274Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-23T08:38:27.274Z"
             },
             {
               "$type": "Document",
@@ -115,12 +113,11 @@
               "ToolTip": "C:\\Users\\class_student\\source\\repos\\last\\Demo2203\\Demo2203\\Windows\\UserAndManagerWindow.axaml",
               "RelativeToolTip": "Demo2203\\Windows\\UserAndManagerWindow.axaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-03-23T07:28:53.414Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-23T07:28:53.414Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 3,
               "Title": "UserAndManagerWindow.axaml.cs",
               "DocumentMoniker": "C:\\Users\\class_student\\source\\repos\\last\\Demo2203\\Demo2203\\Windows\\UserAndManagerWindow.axaml.cs",
               "RelativeDocumentMoniker": "Demo2203\\Windows\\UserAndManagerWindow.axaml.cs",
@@ -128,12 +125,11 @@
               "RelativeToolTip": "Demo2203\\Windows\\UserAndManagerWindow.axaml.cs",
               "ViewState": "AgIAAIkAAAAAAAAAAAAAwKEAAAAgAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-23T07:28:53.331Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-23T07:28:53.331Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
               "Title": "ProductUserControl.axaml.cs",
               "DocumentMoniker": "C:\\Users\\class_student\\source\\repos\\last\\Demo2203\\Demo2203\\Windows\\UserControls\\ProductUserControl.axaml.cs",
               "RelativeDocumentMoniker": "Demo2203\\Windows\\UserControls\\ProductUserControl.axaml.cs",
@@ -154,8 +150,7 @@
               "RelativeToolTip": "Demo2203\\Context\\Helper.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABHAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-23T06:53:58.445Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-23T06:53:58.445Z"
             },
             {
               "$type": "Document",
@@ -166,8 +161,7 @@
               "ToolTip": "C:\\Users\\class_student\\source\\repos\\last\\Demo2203\\Demo2203\\MainWindow.axaml",
               "RelativeToolTip": "Demo2203\\MainWindow.axaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-03-23T06:13:34.995Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-23T06:13:34.995Z"
             },
             {
               "$type": "Document",
@@ -179,8 +173,7 @@
               "RelativeToolTip": "Demo2203\\MainWindow.axaml.cs",
               "ViewState": "AgIAABsAAAAAAAAAAAAowCcAAAAgAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-23T06:13:33.249Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-23T06:13:33.249Z"
             },
             {
               "$type": "Document",
@@ -191,8 +184,7 @@
               "ToolTip": "C:\\Users\\class_student\\source\\repos\\last\\Demo2203\\Demo2203\\Windows\\UserControls\\ProductUserControl.axaml",
               "RelativeToolTip": "Demo2203\\Windows\\UserControls\\ProductUserControl.axaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-03-23T07:08:33.37Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-23T07:08:33.37Z"
             }
           ]
         }
