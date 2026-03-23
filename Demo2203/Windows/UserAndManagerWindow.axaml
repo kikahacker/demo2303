@@ -1,0 +1,57 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:local="using:Demo2203.Windows"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+        x:Class="Demo2203.Windows.UserAndManagerWindow"
+        Title="ООО «Спортивные товары»"
+        FontFamily="Comic Sans MS"
+        Icon="../Assets/icon.ico"
+        MinHeight="600"
+        MinWidth="850"
+        x:DataType="local:UserAndManagerWindow">
+  <Border BorderThickness="10"
+          BorderBrush="#92d050">
+  <Grid RowDefinitions="Auto,Auto,*">
+	  <StackPanel Orientation="Horizontal" 
+                  Margin="20">
+		  <Image Source="../Assets/logo.png" 
+                 Width="50"/>
+          <TextBlock VerticalAlignment="Center"
+                     Text="Главное окно"
+                     Margin="10"
+                     FontSize="24"
+                     FontWeight="Bold"/>
+          <StackPanel HorizontalAlignment="Right" Margin="30 10">
+			  <TextBlock Text="ТУТ ФИО БУДЕТ" Name="FIO"/>
+			  <TextBlock Text="ТУТ РОЛЬ"
+                         FontWeight="Light"
+                         Name="Role"/>
+          </StackPanel>
+          <Button Click="Exit"
+                  BorderBrush="Black"
+                  BorderThickness="2"
+                  Background="#349c3d">
+			  <TextBlock Text="Выйти" FontSize="16" Foreground="White"/>
+          </Button>
+      </StackPanel>
+      <StackPanel Orientation="Horizontal"
+                  Grid.Row="1"
+                  Margin="20 5">
+      <TextBox Name="Search" KeyUp="Search_KeyUp" Width="470" Margin="5"/>
+          <ComboBox Name="ProizvoditelSort"
+                    Margin="5" 
+                    ItemsSource="{Binding ListProizvoditel}" 
+                    DisplayMemberBinding="{Binding Name}"
+                    SelectionChanged="ProizvoditelSort_SelectionChanged"/>
+          <ComboBox Name="PriceSort" Margin="5" SelectionChanged="PriceSort_SelectionChanged"/>
+          <TextBlock Text="10 / 30" VerticalAlignment="Center" Margin="10 0" Name="Counter"/>
+      </StackPanel>
+      <ListBox Margin="20 5"
+               Name="ProductsListBox" 
+               Grid.Row="2"
+               ItemsSource="{Binding ProductsList}"/>
+  </Grid>
+  </Border>
+</Window>

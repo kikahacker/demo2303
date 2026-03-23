@@ -1,0 +1,58 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+        x:Class="Demo2203.MainWindow"
+        Title="ООО «Спортивные товары»"
+        Icon="Assets/icon.ico"
+        MinHeight="400"
+        MinWidth="400"
+        MaxHeight="450"
+        MaxWidth="450"
+        FontFamily="Comic Sans MS">
+    <Border BorderBrush="#92d050" 
+            BorderThickness="15">
+		<StackPanel Margin="20">
+			<StackPanel Orientation="Horizontal" 
+                        Margin="0 0 0 20">
+				<Image Source="Assets/logo.png" 
+                       Width="45"/>
+                <TextBlock Text="Авторизация" 
+                           HorizontalAlignment="Center" 
+                           VerticalAlignment="Center" 
+                           Margin="20 0"
+                           FontSize="24"
+                           FontWeight="Bold"/>
+            </StackPanel>
+            <TextBlock Text="Введите логин" 
+                       Margin="5"/>
+            <TextBox Name="Login" 
+                     Margin="5"/>
+            <TextBlock Text="Введите пароль" 
+                       Margin="5"/>
+            <TextBox Name="Password" 
+                     PasswordChar="*"/>
+            <StackPanel Orientation="Horizontal" 
+                        Margin="30" 
+                        HorizontalAlignment="Center">
+            <Button BorderBrush="Black"
+                    BorderThickness="2"
+                    Click="Guest_Mode"
+                    Background="#349c3d" Margin="12">
+            <TextBlock Text="Гостевой режим"
+                       Foreground="White"
+                       FontSize="16"/>
+            </Button>
+            <Button BorderBrush="Black"
+                    BorderThickness="2"
+                    Click="Auth"
+                    Background="#349c3d" Margin="12">
+            <TextBlock Text="Войти"
+                       Foreground="White"
+                       FontSize="16"/>
+            </Button>
+            </StackPanel>
+        </StackPanel>
+    </Border>
+</Window>

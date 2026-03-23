@@ -1,0 +1,80 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:local="using:Demo2203.Windows"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+        x:Class="Demo2203.Windows.AddProduct"
+        Title="ООО «Спортивные товары»"
+        MinWidth="450"
+        MinHeight="950"
+        MaxHeight="970"
+        x:DataType="local:AddProduct"
+        MaxWidth="470"
+        FontFamily="Comic Sans MS">
+  <Border BorderThickness="15"
+          BorderBrush="#92d050">
+    <StackPanel Margin="20">
+		<StackPanel Orientation="Horizontal">
+			<Image Source="../Assets/logo.png" 
+                   Width="45"/>
+			<TextBlock Text="Добавление товара" 
+                       VerticalAlignment="Center" 
+                       Margin="15 0"
+                       FontSize="24"
+                       FontWeight="Bold"
+                       Name="Title"/>
+        </StackPanel>
+        <TextBlock Text="Введите артикль" Margin="0 10 0 5"/>
+        <TextBox Name="Article"/>
+        <TextBlock Text="Введите наименование" Margin="0 5"/>
+        <TextBox Name="Name"/>
+        <TextBlock Text="Введите описание" Margin="0 5"/>
+        <TextBox Name="Description"/>
+        <TextBlock Text="Введите цену" Margin="0 5"/>
+        <NumericUpDown Minimum="0" ShowButtonSpinner="False" Name="Price"/>
+        <TextBlock Text="Введите количество на складе" Margin="0 5"/>
+        <NumericUpDown Minimum="0" ShowButtonSpinner="False" Name="Quantity"/>
+        <TextBlock Text="Введите максимальную скидку" Margin="0 5"/>
+        <NumericUpDown Minimum="0" ShowButtonSpinner="False" Name="MaxDiscount" Maximum="100"/>
+        <TextBlock Text="Введите актуальную скидку" Margin="0 5"/>
+        <NumericUpDown Minimum="0" Maximum="100" ShowButtonSpinner="False" Name="ActualDiscount"/>
+        <TextBlock Text="Выберите поставщика" Margin="0 5"/>
+        <ComboBox ItemsSource="{Binding PostavshikiList}" Name="PostavshikiCB"
+                  DisplayMemberBinding="{Binding Name}"/>
+        <TextBlock Text="Выберите производителя" Margin="0 5"/>
+        <ComboBox ItemsSource="{Binding ProizvoditeliList}" Name="ProizvoditeliCB"
+                  DisplayMemberBinding="{Binding Name}"/>
+        <TextBlock Text="Выберите категорию" Margin="0 5"/>
+        <ComboBox ItemsSource="{Binding CategoryList}" Name="CategoryCB"
+                  DisplayMemberBinding="{Binding Name}"/>
+        <TextBlock Text="Выберите единицу измерения" Margin="0 5"/>
+        <ComboBox ItemsSource="{Binding UnitList}" Name="UnitCB"
+                  DisplayMemberBinding="{Binding Name}"/>
+        <StackPanel Orientation="Horizontal"
+                    HorizontalAlignment="Center"
+                    Margin="30">
+            <Button Click="Cancel"
+                    BorderBrush="Black"
+                    BorderThickness="2"
+                    Background="#349c3d" Margin="10">
+				<TextBlock Text="Отмена" Foreground="White"/>
+            </Button>
+            <Button Click="Delete"
+                    BorderBrush="Black"
+                    BorderThickness="2"
+                    Background="#349c3d" Margin="10"
+                    IsVisible="False"
+                    Name="DeleteButton">
+				<TextBlock Text="Удалить" Foreground="White"/>
+            </Button>
+            <Button Click="Add"
+                    BorderBrush="Black"
+                    BorderThickness="2"
+                    Background="#349c3d" Margin="10">
+				<TextBlock Text="Добавить" Foreground="White" Name="addButton"/>
+            </Button>
+        </StackPanel>
+    </StackPanel>
+  </Border>
+</Window>
